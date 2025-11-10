@@ -1,0 +1,5 @@
+{
+  "name": "Bioinformatics Pipeline Generator",
+  "description": "An application that generates a bash script for a common bioinformatics workflow, including variant calling and consensus genome generation, using the Gemini API.",
+  "requestFramePermissions": []
+}
